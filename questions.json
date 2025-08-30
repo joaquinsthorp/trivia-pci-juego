@@ -1,0 +1,102 @@
+[
+  {
+    "q": "¿Qué es el fuego?",
+    "choices": [
+      "Una manifestación energética de una reacción química llamada combustión.",
+      "Una mezcla de oxígeno y agua a alta temperatura.",
+      "Un proceso exclusivamente físico de calentamiento del aire.",
+      "Un fenómeno eléctrico sin reacción química."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "¿Cuáles son los cuatro elementos del tetraedro del fuego?",
+    "choices": [
+      "Calor, combustible, comburente (oxígeno) y reacción química en cadena.",
+      "Calor, agua, humo y chispa.",
+      "Combustible, viento, electricidad y llama.",
+      "Oxígeno, nitrógeno, hidrógeno y calor."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "¿Cuál NO es una forma de propagación del calor mencionada en el material?",
+    "choices": [
+      "Evaporación.",
+      "Conducción.",
+      "Convección.",
+      "Radiación."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "Según el Decreto 351/79, ¿qué caracteriza a los fuegos Clase A?",
+    "choices": [
+      "Se producen en sólidos inflamables como madera, papel y textiles.",
+      "Se producen en líquidos y gases inflamables.",
+      "Se producen en equipos energizados.",
+      "Se producen en metales livianos como magnesio o aluminio."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "¿Cuál es el símbolo de la Clase B según el material?",
+    "choices": [
+      "Letra B blanca sobre un cuadrado con fondo rojo.",
+      "Letra B blanca sobre un triángulo verde.",
+      "Letra B negra sobre un círculo azul.",
+      "Letra B amarilla sobre una estrella."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "Para fuegos Clase B, ¿qué acción está expresamente desaconsejada?",
+    "choices": [
+      "Intentar apagar con agua.",
+      "Cortar el suministro de material inflamable.",
+      "Sofocar el fuego para quitar oxígeno.",
+      "Usar un extintor adecuado."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "Para fuegos Clase C (equipos energizados), ¿qué acción es fundamental?",
+    "choices": [
+      "Cortar el suministro eléctrico antes de actuar.",
+      "Apagar con agua a chorro.",
+      "Usar siempre arena.",
+      "Abrir puertas y ventanas para ventilar primero."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "¿Qué tipo de extintor es común y sirve para fuegos A, B y C atacando la reacción en cadena?",
+    "choices": [
+      "Polvo químico seco (PQS).",
+      "Agua a presión.",
+      "CO₂ únicamente.",
+      "Espuma exclusiva para Clase K."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "Al usar un extintor, ¿a dónde se debe apuntar?",
+    "choices": [
+      "A la base del fuego.",
+      "Al centro de las llamas.",
+      "A la parte más alta del humo.",
+      "A la pared más cercana."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "q": "¿Qué recomendación general es correcta según el material?",
+    "choices": [
+      "Evitar sobrecargar las redes eléctricas.",
+      "Guardar líquidos inflamables sin rótulo.",
+      "Usar agua para todo tipo de fuego.",
+      "Dejar grasa acumulada para formar una barrera."
+    ],
+    "answerIndex": 0
+  }
+]

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trivia PCI - Lobby</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+  <div class="card">
+    <h1>🎯 Trivia PCI</h1>
+    <p>Modo anfitrión (crear sala)</p>
+    <button id="createBtn">Crear sala</button>
+    <div id="room" class="hidden">
+      <h2>Código: <span id="code"></span></h2>
+      <div id="qr"></div>
+      <p>Comparte este QR o el código con tus jugadores.</p>
+      <a id="hostLink" class="button" href="#">Ir a panel de anfitrión</a>
+      <h3>Jugadores en sala</h3>
+      <ul id="players"></ul>
+    </div>
+    <hr>
+    <p><a href="/join.html">¿Eres jugador? Toca aquí para unirte a una sala</a></p>
+  </div>
+  <script src="/lobby.js"></script>
+</body>
+</html>
